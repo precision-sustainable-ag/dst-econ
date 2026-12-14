@@ -8,48 +8,30 @@
     "dev": "vite",
     "build": "vite build",
     "start": "vite",
-    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@babel/traverse": "^7.23.2",
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
-    "@mapbox/mapbox-gl-draw": "^1.4.2",
-    "@mapbox/mapbox-gl-geocoder": "^5.0.1",
-    "@mui/icons-material": "^5.13.7",
-    "@mui/material": "^5.13.7",
-    "@reduxjs/toolkit": "^2.0.0",
-    "@turf/area": "^6.5.0",
-    "@turf/centroid": "^6.5.0",
-    "@vitejs/plugin-react": "^4.0.2",
-    "highcharts": "^11.1.0",
-    "highcharts-react-official": "^3.2.0",
-    "mapbox-gl": "^2.15.0",
-    "postcss": "^8.4.31",
+    "@mui/icons-material": "^9.5.0",
+    "@mui/material": "^9.5.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-draggable": "^4.4.5",
-    "react-redux": "^9.2.0",
-    "react-router-dom": "^6.14.1",
-    "react-to-print": "^2.14.15",
+    "react-redux": "^9.3.1",
+    "recharts": "^3.11.1",
+    "redux": "^5.0.1",
     "redux-autosetters": "https://github.com/precision-sustainable-ag/redux-autosetters",
     "sass": "^1.63.6",
-    "shapefile": "^0.6.6",
-    "shared-react-components": "github:precision-sustainable-ag/shared-react-components#feature/infosheet",
-    "vite": "^4.4.1"
+    "shared-react-components": "github:precision-sustainable-ag/shared-react-components#upgrade/mui-v9",
+    "vite": "^8.0.16"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.4.3",
     "@types/react": "^18.2.14",
     "@types/react-dom": "^18.2.6",
-    "eslint": "^8.44.0",
-    "eslint-config-airbnb": "^19.0.4",
-    "eslint-plugin-import": "^2.27.5",
-    "eslint-plugin-react": "^7.32.2",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-react-refresh": "^0.4.1"
-  },
-  "overrides": {
-    "esbuild": "0.25.0"
+    "@vitejs/plugin-react": "^6.0.2"
   }
 }
